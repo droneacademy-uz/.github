@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="DroneAcademy mark">
+  <title>DroneAcademy</title>
+  <defs>
+    <style>
+      .blade { fill: #1E293B; transform-origin: 64px 64px; }
+      .hub-ring { fill: none; stroke: #B48A3E; stroke-width: 3.5; }
+      .hub-core { fill: #B48A3E; }
+      .spin {
+        animation: da-spin 10s linear infinite;
+        transform-origin: 64px 64px;
+      }
+      @keyframes da-spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .spin { animation: none; }
+      }
+    </style>
+  </defs>
+  <!-- Outer soft frame -->
+  <circle cx="64" cy="64" r="58" fill="none" stroke="#1E293B" stroke-width="2" opacity="0.12"/>
+  <g class="spin">
+    <!-- Four geometric propeller blades -->
+    <path class="blade" d="M64 18 C70 18 74 28 72 40 C70 50 66 56 64 58 C62 56 58 50 56 40 C54 28 58 18 64 18Z"/>
+    <path class="blade" d="M110 64 C110 70 100 74 88 72 C78 70 72 66 70 64 C72 62 78 58 88 56 C100 54 110 58 110 64Z"/>
+    <path class="blade" d="M64 110 C58 110 54 100 56 88 C58 78 62 72 64 70 C66 72 70 78 72 88 C74 100 70 110 64 110Z"/>
+    <path class="blade" d="M18 64 C18 58 28 54 40 56 C50 58 56 62 58 64 C56 66 50 70 40 72 C28 74 18 70 18 64Z"/>
+  </g>
+  <circle class="hub-ring" cx="64" cy="64" r="16"/>
+  <circle class="hub-core" cx="64" cy="64" r="8"/>
+</svg>

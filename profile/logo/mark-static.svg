@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="DroneAcademy mark">
+  <title>DroneAcademy</title>
+  <!-- Static export basis (no animation) for PNG / favicon -->
+  <circle cx="64" cy="64" r="58" fill="#0B1220"/>
+  <path fill="#E8EEF5" d="M64 22 C69 22 73 31 71 42 C69 51 66 56 64 58 C62 56 59 51 57 42 C55 31 59 22 64 22Z"/>
+  <path fill="#E8EEF5" d="M106 64 C106 69 97 73 86 71 C77 69 72 66 70 64 C72 62 77 59 86 57 C97 55 106 59 106 64Z"/>
+  <path fill="#E8EEF5" d="M64 106 C59 106 55 97 57 86 C59 77 62 72 64 70 C66 72 69 77 71 86 C73 97 69 106 64 106Z"/>
+  <path fill="#E8EEF5" d="M22 64 C22 59 31 55 42 57 C51 59 56 62 58 64 C56 66 51 69 42 71 C31 73 22 69 22 64Z"/>
+  <circle cx="64" cy="64" r="16" fill="none" stroke="#B48A3E" stroke-width="3.5"/>
+  <circle cx="64" cy="64" r="8" fill="#B48A3E"/>
+</svg>
